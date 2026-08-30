@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your True Name — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="14_true_name">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<article class="passage">
+  <header class="passage-header">
+    <h1>Your True Name</h1>
+    <div class="meta"><span class="tag">archive</span> <span class="tag">name</span> <span class="tag">ending</span></div>
+    <div class="inventory-req">Requires: <span class='inv req'>brass-key</span></div>
+  </header>
+  <div class="prose"><div><h1>Your True Name</h1><p>You pay the coin. The eye blinks, and a book slides out.</p><p>Inside, in handwriting you recognize as yours but have never written:</p><blockquote><b>Your name is Ashen.</b></blockquote><p>The moment you read it, you remember: you *were* the astronomer. You built the stair to watch the loom because the festival loop kept trapping you. You tore the chart and hid the key.</p><p>Speaking the name will rethread you into the story as its keeper. Refusing will let you walk away — but the story will keep looping without a keeper.</p></div></div>
+  <nav class="choices">
+<h3>What do you do?</h3>
+<ul>
+  <li><a class="choice-link" href="22_name_ending.html">Speak the name to the archive and claim the ending</a></li>
+  <li><a class="choice-link" href="17_weaver.html">Refuse the name and remain unnamed</a></li>
+</ul>
+</nav>
+
+</article>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

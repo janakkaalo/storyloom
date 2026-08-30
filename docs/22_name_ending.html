@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keeper — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="22_name_ending">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<article class="passage">
+  <header class="passage-header">
+    <h1>Keeper</h1>
+    <div class="meta"><span class="tag">ending</span> <span class="tag">keeper</span> <span class="tag">name</span></div>
+    
+  </header>
+  <div class="prose"><div><h1>Keeper</h1><p>You speak: “I am Ashen.”</p><p>The Archive exhales and stamps the name on every blank book at once. The observatory dome turns on its own. Brindle’s festival doesn’t start — it *remembers* that it already happened, and the villagers finally pack up the bunting with gentle hands.</p><p>You sit at the astronomer’s desk. The loom resumes without you having to hold it.</p><p>Outside the window, someone new wakes at the crossroads, finding a <b>worn map</b> in their pocket — in your handwriting.</p><blockquote><b>Ending: Keeper</b> — You remembered, so the story can be tended. The loop is broken, but the loom remains. <a href="01_crossroads.md">Restart</a></blockquote></div></div>
+  <div class="ending"><p>★ <strong>Ending reached</strong> — <a href="index.html">Restart</a> · <a href="map.html">View Map</a></p></div>
+</article>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

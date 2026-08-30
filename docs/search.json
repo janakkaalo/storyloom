@@ -1,0 +1,253 @@
+[
+  {
+    "id": "12_backroom",
+    "title": "The Back Room",
+    "description": "A room that shouldn't fit inside the inn.",
+    "tags": [
+      "inn",
+      "dream"
+    ],
+    "body": "# The Back Room\n\nThe back room is larger than the inn. Its window looks out onto the **observatory**, though the inn is supposedly downhill in the village.\n\nOn the pillow: a single **dream-thread**, silver and warm.\n\nWhen you sleep, you don\u2019t dream of the past. You dream of the *draft* \u2014 the festival as it was first imagined, before it was cut from the story.\n\nYou wake with the thread in your fist",
+    "ending": false
+  },
+  {
+    "id": "14_true_name",
+    "title": "Your True Name",
+    "description": "A name is a key.",
+    "tags": [
+      "archive",
+      "name",
+      "ending"
+    ],
+    "body": "# Your True Name\n\nYou pay the coin. The eye blinks, and a book slides out.\n\nInside, in handwriting you recognize as yours but have never written:\n\n> **Your name is Ashen.**\n\nThe moment you read it, you remember: you *were* the astronomer. You built the stair to watch the loom because the festival loop kept trapping you. You tore the chart and hid the key.\n\nSpeaking the name will rethread you into ",
+    "ending": false
+  },
+  {
+    "id": "15_lock",
+    "title": "The Picked Lock",
+    "description": "The door sees you.",
+    "tags": [
+      "archive",
+      "danger"
+    ],
+    "body": "# The Picked Lock\n\nYou slide a hairpin into the eye. It blinks hard, tears of light running down the stone.\n\nIt *sees* you \u2014 not your face, but your **inventory**, your **history**, every passage you\u2019ve visited.\n\nA voice like pages turning says: \u201cThief with a map. You may enter, but the book you wanted is now a different book.\u201d\n\nThe door opens a crack. Whether what\u2019s inside is still your name is a",
+    "ending": false
+  },
+  {
+    "id": "20_log",
+    "title": "The Last Log Entry",
+    "description": "The truth the astronomer left for the next keeper.",
+    "tags": [
+      "observatory",
+      "lore",
+      "ending"
+    ],
+    "body": "# The Last Log Entry\n\n> \u201cDay 2,441. The festival is a memory leak. Brindle rewinds to one breath before music because we never paid the cost of an ending. The hollow flute is the cost \u2014 one memory for one ending. I traded mine and forgot why I stayed. If you remember your name, you can pay it *forward* instead of back.\u201d\n\nThe log ends with a smeared handprint and a sketch of the **eye-shaped keyhol",
+    "ending": false
+  },
+  {
+    "id": "06_archive",
+    "title": "The Archive of Lost Names",
+    "description": "A library where every book is blank until you pay.",
+    "tags": [
+      "village",
+      "archive",
+      "puzzle"
+    ],
+    "body": "# The Archive of Lost Names\n\nThe door has no handle, only an **eye-shaped keyhole** that blinks.\n\nA plaque reads:\n\n```\nInsert truth to receive truth.\nInsert lie to receive echo.\n```\n\nYour **silver coin** hums. If you pay it here, you\u2019ll learn the name you woke up without \u2014 the one the thicket was trying to say.\n\nBut the lock also looks pickable, if you don\u2019t mind being *seen* by whatever lives ins",
+    "ending": false
+  },
+  {
+    "id": "11_quarters",
+    "title": "The Astronomer's Quarters",
+    "description": "Someone lived here until recently. The tea is still warm.",
+    "tags": [
+      "observatory",
+      "lore"
+    ],
+    "body": "# The Astronomer's Quarters\n\nA tiny room under the dome. A cot, a kettle still steaming, a wall covered in **star-charts that update themselves**. One corner of the wall is conspicuously blank \u2014 as if a chart was torn away. Your **star-chart** fits the gap perfectly.\n\nThe logbook\u2019s last line is fresh ink:\n\n> \u201cIf you\u2019re reading this, you\u2019re the new astronomer. Don\u2019t trust the village. The festival ",
+    "ending": false
+  },
+  {
+    "id": "22_name_ending",
+    "title": "Keeper",
+    "description": "A name becomes a role.",
+    "tags": [
+      "ending",
+      "keeper",
+      "name"
+    ],
+    "body": "# Keeper\n\nYou speak: \u201cI am Ashen.\u201d\n\nThe Archive exhales and stamps the name on every blank book at once. The observatory dome turns on its own. Brindle\u2019s festival doesn\u2019t start \u2014 it *remembers* that it already happened, and the villagers finally pack up the bunting with gentle hands.\n\nYou sit at the astronomer\u2019s desk. The loom resumes without you having to hold it.\n\nOutside the window, someone new",
+    "ending": true
+  },
+  {
+    "id": "04_observatory",
+    "title": "The Obsidian Observatory",
+    "description": "A lens that shows the story as the stars see it.",
+    "tags": [
+      "observatory",
+      "lore"
+    ],
+    "body": "# The Obsidian Observatory\n\nThe stair is a single slab of glassy rock. At the top, the **observatory dome** is cracked open like an egg. A vast **lens** on brass gears points not at the sky but at the crossroads below.\n\nThe **astronomer's logbook** flutters:\n\n> \u201cThe story loops. Not a circle \u2014 a loom. Cut one thread, another pulls taut.\u201d\n\nYou find a **star-chart** etched on vellum. It shifts when ",
+    "ending": false
+  },
+  {
+    "id": "09_hollow",
+    "title": "The Hollow Hill",
+    "description": "Where the story listens back.",
+    "tags": [
+      "forest",
+      "hollow",
+      "lore"
+    ],
+    "body": "# The Hollow Hill\n\nThe hill is hollow \u2014 not empty, but *hollow as a throat*. Inside, the air is warm and smells like old paper.\n\nRoots form a loom. Threads of light are being woven by no hands at all.\n\n> You hear your own voice from the walls: \u201cI didn\u2019t want to be the one who remembers.\u201d\n\nIf you have the **hollow flute**, it vibrates here, eager to be played. If you don\u2019t, the only way is forward,",
+    "ending": false
+  },
+  {
+    "id": "18_lullaby",
+    "title": "The Lullaby",
+    "description": "A song that puts the forest to sleep and wakes the hill.",
+    "tags": [
+      "hollow",
+      "flute",
+      "ending"
+    ],
+    "body": "# The Lullaby\n\nYou play the hollow flute. The hill inhales and *sleeps* \u2014 trees stop whispering, roots loosen, and for the first time the forest is quiet.\n\nIn the quiet, the hill opens like an eye, showing a **knot of thread** at its heart \u2014 the central knot the observatory lens showed you.\n\nYou can sing it awake or sing it to Brindle. The same lullaby does both, depending on who hears it.",
+    "ending": false
+  },
+  {
+    "id": "05_inn",
+    "title": "The Moth-Eater's Inn",
+    "description": "A warm hearth that charges in stories, not coin.",
+    "tags": [
+      "village",
+      "inn"
+    ],
+    "body": "# The Moth-Eater's Inn\n\nInside, moths the size of owls cling to the rafters. The innkeeper \u2014 a woman with moth wings stitched to her back \u2014 does not ask for coin.\n\n\u201cWe trade in stories. One story buys one night. One secret buys two.\u201d\n\nThe fire is too perfect. It never needs wood, never throws sparks.\n\nShe eyes your **worn map**: \u201cThat\u2019s not yours. It\u2019s *his* \u2014 the one who built the stair.\u201d\n\nYou ca",
+    "ending": false
+  },
+  {
+    "id": "16_flute",
+    "title": "The Hollow Flute",
+    "description": "An instrument that plays one note the world has been waiting for.",
+    "tags": [
+      "forest",
+      "item"
+    ],
+    "body": "# The Hollow Flute\n\nThe flute is light as breath. When you hold it to the air \u2014 not your mouth \u2014 it plays itself: a single, pure note that makes the glade's light ripple.\n\nYou understand now: this is the **missing note** from the festival. The fiddler in the square is waiting for *this*.\n\nIt also fits the eye-shaped keyhole in the archive, if you ever get desperate.\n\nThe note fades, but the air st",
+    "ending": false
+  },
+  {
+    "id": "01_crossroads",
+    "title": "The Starlit Crossroads",
+    "description": "You awaken where three roads meet under a fractured sky.",
+    "tags": [
+      "start",
+      "crossroads"
+    ],
+    "body": "# The Starlit Crossroads\n\nYou wake on cold stone where three roads converge. The sky above is split \u2014 one half starlit, the other dawn-pale.\n\n- To the **north**, warm lantern light spills from **Brindle Village**.\n- To the **east**, the **Whispering Thicket** breathes, branches shifting though there is no wind.\n- To the **west**, an **Obsidian Stair** coils up to a ruined observatory, its lens cat",
+    "ending": false
+  },
+  {
+    "id": "10_lens",
+    "title": "Through the Lens",
+    "description": "Seeing the weave.",
+    "tags": [
+      "observatory",
+      "vision"
+    ],
+    "body": "# Through the Lens\n\nYou look.\n\nYou see **all paths at once** \u2014 the inn, the archive, the glade, the hollow \u2014 as threads on a loom. Each choice is a crossing. At the center, a single dark thread holds everything together.\n\nIf you cut it, the whole story unravels \u2014 and something else can be woven.\n\nYou also see yourself, from above, looking through the lens at yourself looking through the lens, fore",
+    "ending": false
+  },
+  {
+    "id": "08_brambles",
+    "title": "Bramble-Bound",
+    "description": "A choice that costs skin.",
+    "tags": [
+      "forest",
+      "danger"
+    ],
+    "body": "# Bramble-Bound\n\nYou refuse. The thicket respects refusal \u2014 it simply makes you *earn* every step.\n\nThorns hook your sleeves, your hair. Each pull costs a thread of clothing, a scratch, a small forgotten thing: the name of a street, the taste of summer peaches.\n\nYou bleed, but you\u2019re through. Ahead, a **hollow hill** pulses faintly. Behind, the crossroads is closer than it should be, as if distanc",
+    "ending": false
+  },
+  {
+    "id": "17_weaver",
+    "title": "The Weaver",
+    "description": "You meet the one who built the loom.",
+    "tags": [
+      "hollow",
+      "weaver",
+      "ending"
+    ],
+    "body": "# The Weaver\n\nThe Weaver is not a person. It\u2019s the *shape* people make when they tend a story too long. Its hands are your hands. Its face is the astronomer's, and the innkeeper's, and yours.\n\n\u201cWeave or cut?\u201d it asks, holding out two spools: one silver (ending), one shadow (continuation).\n\n> \u201cEvery story wants to end. Every storyteller wants it to continue.\u201d\n\nYou realize the hollow *is* the loom\u2019s",
+    "ending": false
+  },
+  {
+    "id": "21_festival_true",
+    "title": "The Festival, At Last",
+    "description": "A true ending.",
+    "tags": [
+      "ending",
+      "festival",
+      "celebration"
+    ],
+    "body": "# The Festival, At Last\n\nYou play the hollow flute. One note \u2014 that\u2019s all it takes.\n\nThe fiddler\u2019s bow falls. Music spills like water. Villagers inhale \u2014 *really* inhale \u2014 for the first time in a long story, and then they dance. Not a loop. A *through-line*. Children laugh without listening for a cue.\n\nThe thicket, far away, sighs and finally stops negotiating. The observatory lens fogs, its job d",
+    "ending": true
+  },
+  {
+    "id": "02_village",
+    "title": "Brindle Village",
+    "description": "A village that remembers festivals that never happened.",
+    "tags": [
+      "village",
+      "safe"
+    ],
+    "body": "# Brindle Village\n\nBrindle is wrong in a cozy way. Bunting flutters for a festival no one attends. Tables are set, stew is warm, but the villagers speak in half-sentences, as if listening for a cue.\n\nAn **old woman** presses a **silver coin** into your palm.\n\n\u201cThis pays for one truth down at the archive. Don\u2019t spend it on a lie.\u201d\n\n- The **Moth-Eater's Inn** glows with amber windows.\n- The **Archiv",
+    "ending": false
+  },
+  {
+    "id": "03_thicket",
+    "title": "The Whispering Thicket",
+    "description": "A forest that negotiates.",
+    "tags": [
+      "forest",
+      "danger"
+    ],
+    "body": "# The Whispering Thicket\n\nThe thicket does not block you. It *considers* you.\n\n```\nLeaves fall upward here.\n```\n\nA voice without a source says: \u201cGive us one memory and we will give you one path. Refuse and we will give you two, both unkind.\u201d\n\nYou realize the trees are not trees at all \u2014 they are **people who accepted a second gift**.\n\n- Trade a memory?\n- Refuse?\n- Or stand perfectly still and list",
+    "ending": false
+  },
+  {
+    "id": "19_cut_thread",
+    "title": "The Cut Thread",
+    "description": "An ending that is also an unweaving.",
+    "tags": [
+      "ending",
+      "void"
+    ],
+    "body": "# The Cut Thread\n\nYou cut.\n\nThe starlit sky snaps shut like a book. Brindle\u2019s lanterns go out \u2014 not with darkness but with *unmaking*. The thicket exhales and is gone. The observatory lens shows nothing because there is nothing to show.\n\nYou stand in white, holding shears that are now empty.\n\nIn your other hand: a single **dream-thread**, still warm. You could reweave, if you wanted.\n\n> **Ending: ",
+    "ending": true
+  },
+  {
+    "id": "13_festival",
+    "title": "The Festival That Never Starts",
+    "description": "A celebration stuck one note before the chorus.",
+    "tags": [
+      "village",
+      "festival",
+      "puzzle"
+    ],
+    "body": "# The Festival That Never Starts\n\nAll of Brindle gathers in the square. Lanterns are lit. A fiddler holds his bow above the strings, frozen. Children hold their breath.\n\nThey are waiting for the **hollow flute**. No one remembers why, but every body remembers the *shape* of waiting.\n\nA villager whispers: \u201cIf the music starts, the story will finally have an ending. If you cut the bunting, it will h",
+    "ending": false
+  },
+  {
+    "id": "07_glade",
+    "title": "The Sunlit Glade",
+    "description": "A kindness you didn't earn.",
+    "tags": [
+      "forest",
+      "glade"
+    ],
+    "body": "# The Sunlit Glade\n\nYou whisper a childhood memory \u2014 the smell of rain on a tin roof \u2014 and the thicket *inhales*. Branches draw back.\n\nBeyond is a **sunlit glade** that should not exist. Light falls like warm water. A **hollow flute** rests on a stone, carved from a single bone.\n\nWhen you lift it, you *remember* the memory you gave, plus one you never lived: a festival in Brindle where everyone da",
+    "ending": false
+  }
+]

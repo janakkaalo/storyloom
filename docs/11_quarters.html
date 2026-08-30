@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Astronomer's Quarters — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="11_quarters">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<article class="passage">
+  <header class="passage-header">
+    <h1>The Astronomer's Quarters</h1>
+    <div class="meta"><span class="tag">observatory</span> <span class="tag">lore</span></div>
+    <div class="inventory-add">You obtained: <span class='inv'>brass-key</span></div>
+  </header>
+  <div class="prose"><div><h1>The Astronomer's Quarters</h1><p>A tiny room under the dome. A cot, a kettle still steaming, a wall covered in <b>star-charts that update themselves</b>. One corner of the wall is conspicuously blank — as if a chart was torn away. Your <b>star-chart</b> fits the gap perfectly.</p><p>The logbook’s last line is fresh ink:</p><blockquote>“If you’re reading this, you’re the new astronomer. Don’t trust the village. The festival is a loop they’re trying to break.”</blockquote><p>A <b>brass key</b> sits on the desk, labeled *ARCHIVE — EYES ONLY*.</p></div></div>
+  <nav class="choices">
+<h3>What do you do?</h3>
+<ul>
+  <li><a class="choice-link" href="20_log.html">Read the final log entry</a></li>
+  <li><a class="choice-link" href="04_observatory.html">Take the brass key and leave</a></li>
+</ul>
+</nav>
+
+</article>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

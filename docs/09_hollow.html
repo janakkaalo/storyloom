@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Hollow Hill — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="09_hollow">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<article class="passage">
+  <header class="passage-header">
+    <h1>The Hollow Hill</h1>
+    <div class="meta"><span class="tag">forest</span> <span class="tag">hollow</span> <span class="tag">lore</span></div>
+    <div class="inventory-req">Requires: <span class='inv req'>hollow-flute</span></div>
+  </header>
+  <div class="prose"><div><h1>The Hollow Hill</h1><p>The hill is hollow — not empty, but *hollow as a throat*. Inside, the air is warm and smells like old paper.</p><p>Roots form a loom. Threads of light are being woven by no hands at all.</p><blockquote>You hear your own voice from the walls: “I didn’t want to be the one who remembers.”</blockquote><p>If you have the <b>hollow flute</b>, it vibrates here, eager to be played. If you don’t, the only way is forward, into the dark where something is already weaving you into the pattern.</p></div></div>
+  <nav class="choices">
+<h3>What do you do?</h3>
+<ul>
+  <li><a class="choice-link" href="17_weaver.html">Step into the hollow and meet the Weaver</a></li>
+  <li><a class="choice-link" href="18_lullaby.html">Play the hollow flute (if you have it)</a></li>
+</ul>
+</nav>
+
+</article>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

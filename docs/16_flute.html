@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Hollow Flute — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="16_flute">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<article class="passage">
+  <header class="passage-header">
+    <h1>The Hollow Flute</h1>
+    <div class="meta"><span class="tag">forest</span> <span class="tag">item</span></div>
+    
+  </header>
+  <div class="prose"><div><h1>The Hollow Flute</h1><p>The flute is light as breath. When you hold it to the air — not your mouth — it plays itself: a single, pure note that makes the glade's light ripple.</p><p>You understand now: this is the <b>missing note</b> from the festival. The fiddler in the square is waiting for *this*.</p><p>It also fits the eye-shaped keyhole in the archive, if you ever get desperate.</p><p>The note fades, but the air stays tuned, as if the world is now listening for an encore.</p></div></div>
+  <nav class="choices">
+<h3>What do you do?</h3>
+<ul>
+  <li><a class="choice-link" href="03_thicket.html">Return to the thicket's edge</a></li>
+  <li><a class="choice-link" href="13_festival.html">Carry it to Brindle's festival square</a></li>
+</ul>
+</nav>
+
+</article>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

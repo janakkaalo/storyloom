@@ -1,0 +1,26 @@
+[project]
+name = "storyloom"
+version = "0.1.0"
+description = "Weave interlinked markdown passages into a playable, GitHub-Pages-ready interactive fiction site"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+authors = [{ name = "StoryLoom" }]
+license = { text = "MIT" }
+keywords = ["interactive-fiction", "static-site", "markdown", "choose-your-own-adventure", "github-pages"]
+
+[project.scripts]
+storyloom = "storyloom.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/your-username/storyloom"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["storyloom*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

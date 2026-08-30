@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Obsidian Observatory — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="04_observatory">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<article class="passage">
+  <header class="passage-header">
+    <h1>The Obsidian Observatory</h1>
+    <div class="meta"><span class="tag">observatory</span> <span class="tag">lore</span></div>
+    <div class="inventory-add">You obtained: <span class='inv'>star-chart</span></div>
+  </header>
+  <div class="prose"><div><h1>The Obsidian Observatory</h1><p>The stair is a single slab of glassy rock. At the top, the <b>observatory dome</b> is cracked open like an egg. A vast <b>lens</b> on brass gears points not at the sky but at the crossroads below.</p><p>The <b>astronomer's logbook</b> flutters:</p><blockquote>“The story loops. Not a circle — a loom. Cut one thread, another pulls taut.”</blockquote><p>You find a <b>star-chart</b> etched on vellum. It shifts when you aren’t looking.</p><p>Looking through the lens will show you the *weave* — but it may also show you looking back at yourself.</p></div></div>
+  <nav class="choices">
+<h3>What do you do?</h3>
+<ul>
+  <li><a class="choice-link" href="10_lens.html">Look through the great lens</a></li>
+  <li><a class="choice-link" href="11_quarters.html">Search the astronomer's quarters</a></li>
+  <li><a class="choice-link" href="01_crossroads.html">Descend before night notices you</a></li>
+</ul>
+</nav>
+
+</article>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

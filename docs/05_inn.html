@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Moth-Eater's Inn — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="05_inn">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<article class="passage">
+  <header class="passage-header">
+    <h1>The Moth-Eater's Inn</h1>
+    <div class="meta"><span class="tag">village</span> <span class="tag">inn</span></div>
+    
+  </header>
+  <div class="prose"><div><h1>The Moth-Eater's Inn</h1><p>Inside, moths the size of owls cling to the rafters. The innkeeper — a woman with moth wings stitched to her back — does not ask for coin.</p><p>“We trade in stories. One story buys one night. One secret buys two.”</p><p>The fire is too perfect. It never needs wood, never throws sparks.</p><p>She eyes your <b>worn map</b>: “That’s not yours. It’s *his* — the one who built the stair.”</p><p>You can feel the map wanting to be given away.</p></div></div>
+  <nav class="choices">
+<h3>What do you do?</h3>
+<ul>
+  <li><a class="choice-link" href="12_backroom.html">Offer the worn map for a back room</a></li>
+  <li><a class="choice-link" href="13_festival.html">Ask about the festival that never starts</a></li>
+  <li><a class="choice-link" href="02_village.html">Leave the inn</a></li>
+</ul>
+</nav>
+
+</article>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

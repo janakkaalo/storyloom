@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Whispering Thicket — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="03_thicket">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<article class="passage">
+  <header class="passage-header">
+    <h1>The Whispering Thicket</h1>
+    <div class="meta"><span class="tag">forest</span> <span class="tag">danger</span></div>
+    
+  </header>
+  <div class="prose"><div><h1>The Whispering Thicket</h1><p>The thicket does not block you. It *considers* you.</p><pre><code>Leaves fall upward here.
+</code></pre><p>A voice without a source says: “Give us one memory and we will give you one path. Refuse and we will give you two, both unkind.”</p><p>You realize the trees are not trees at all — they are <b>people who accepted a second gift</b>.</p><ul><li>Trade a memory?</li><li>Refuse?</li><li>Or stand perfectly still and listen until it says your true name?</li></ul></div></div>
+  <nav class="choices">
+<h3>What do you do?</h3>
+<ul>
+  <li><a class="choice-link" href="07_glade.html">Trade a memory for safe passage</a></li>
+  <li><a class="choice-link" href="08_brambles.html">Refuse and push through the brambles</a></li>
+  <li><a class="choice-link" href="09_hollow.html" data-requires="hollow-flute">Listen until the trees speak your name</a></li>
+</ul>
+</nav>
+
+</article>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Map — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="map">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<h1>Story Map</h1>
+<p class="subtitle">22 passages · 44 choices</p>
+<div id="map-container"></div>
+<script type="application/json" id="graph-data">{
+  "12_backroom": {
+    "title": "The Back Room",
+    "choices": [
+      {
+        "text": "Sleep and dream the festival",
+        "target": "13_festival"
+      },
+      {
+        "text": "Open the window that looks onto the observatory",
+        "target": "04_observatory"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "inn",
+      "dream"
+    ]
+  },
+  "14_true_name": {
+    "title": "Your True Name",
+    "choices": [
+      {
+        "text": "Speak the name to the archive and claim the ending",
+        "target": "22_name_ending"
+      },
+      {
+        "text": "Refuse the name and remain unnamed",
+        "target": "17_weaver"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "archive",
+      "name",
+      "ending"
+    ]
+  },
+  "15_lock": {
+    "title": "The Picked Lock",
+    "choices": [
+      {
+        "text": "Enter despite being seen",
+        "target": "14_true_name"
+      },
+      {
+        "text": "Run \u2014 some doors remember lockpicks",
+        "target": "02_village"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "archive",
+      "danger"
+    ]
+  },
+  "20_log": {
+    "title": "The Last Log Entry",
+    "choices": [
+      {
+        "text": "Take the astronomer's place and keep the loom",
+        "target": "22_name_ending"
+      },
+      {
+        "text": "Burn the log and walk away",
+        "target": "01_crossroads"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "observatory",
+      "lore",
+      "ending"
+    ]
+  },
+  "06_archive": {
+    "title": "The Archive of Lost Names",
+    "choices": [
+      {
+        "text": "Pay the silver coin to learn your name",
+        "target": "14_true_name"
+      },
+      {
+        "text": "Try to pick the eye-shaped lock",
+        "target": "15_lock"
+      },
+      {
+        "text": "Walk away \u2014 some names are heavy",
+        "target": "02_village"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "village",
+      "archive",
+      "puzzle"
+    ]
+  },
+  "11_quarters": {
+    "title": "The Astronomer's Quarters",
+    "choices": [
+      {
+        "text": "Read the final log entry",
+        "target": "20_log"
+      },
+      {
+        "text": "Take the brass key and leave",
+        "target": "04_observatory"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "observatory",
+      "lore"
+    ]
+  },
+  "22_name_ending": {
+    "title": "Keeper",
+    "choices": [],
+    "ending": true,
+    "tags": [
+      "ending",
+      "keeper",
+      "name"
+    ]
+  },
+  "04_observatory": {
+    "title": "The Obsidian Observatory",
+    "choices": [
+      {
+        "text": "Look through the great lens",
+        "target": "10_lens"
+      },
+      {
+        "text": "Search the astronomer's quarters",
+        "target": "11_quarters"
+      },
+      {
+        "text": "Descend before night notices you",
+        "target": "01_crossroads"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "observatory",
+      "lore"
+    ]
+  },
+  "09_hollow": {
+    "title": "The Hollow Hill",
+    "choices": [
+      {
+        "text": "Step into the hollow and meet the Weaver",
+        "target": "17_weaver"
+      },
+      {
+        "text": "Play the hollow flute (if you have it)",
+        "target": "18_lullaby"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "forest",
+      "hollow",
+      "lore"
+    ]
+  },
+  "18_lullaby": {
+    "title": "The Lullaby",
+    "choices": [
+      {
+        "text": "Let the hill wake fully and show you what it guard",
+        "target": "17_weaver"
+      },
+      {
+        "text": "Sing it back to the village so the festival can begin",
+        "target": "21_festival_true"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "hollow",
+      "flute",
+      "ending"
+    ]
+  },
+  "05_inn": {
+    "title": "The Moth-Eater's Inn",
+    "choices": [
+      {
+        "text": "Offer the worn map for a back room",
+        "target": "12_backroom"
+      },
+      {
+        "text": "Ask about the festival that never starts",
+        "target": "13_festival"
+      },
+      {
+        "text": "Leave the inn",
+        "target": "02_village"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "village",
+      "inn"
+    ]
+  },
+  "16_flute": {
+    "title": "The Hollow Flute",
+    "choices": [
+      {
+        "text": "Return to the thicket's edge",
+        "target": "03_thicket"
+      },
+      {
+        "text": "Carry it to Brindle's festival square",
+        "target": "13_festival"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "forest",
+      "item"
+    ]
+  },
+  "01_crossroads": {
+    "title": "The Starlit Crossroads",
+    "choices": [
+      {
+        "text": "Follow the lanterns to Brindle Village",
+        "target": "02_village"
+      },
+      {
+        "text": "Slip into the Whispering Thicket",
+        "target": "03_thicket"
+      },
+      {
+        "text": "Climb the Obsidian Stair to the Observatory",
+        "target": "04_observatory"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "start",
+      "crossroads"
+    ]
+  },
+  "10_lens": {
+    "title": "Through the Lens",
+    "choices": [
+      {
+        "text": "Accept what you see and cut the central thread",
+        "target": "19_cut_thread"
+      },
+      {
+        "text": "Look away and keep the story intact",
+        "target": "04_observatory"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "observatory",
+      "vision"
+    ]
+  },
+  "08_brambles": {
+    "title": "Bramble-Bound",
+    "choices": [
+      {
+        "text": "Crawl toward the hollow sound",
+        "target": "09_hollow"
+      },
+      {
+        "text": "Stumble back to the crossroads, bleeding",
+        "target": "01_crossroads"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "forest",
+      "danger"
+    ]
+  },
+  "17_weaver": {
+    "title": "The Weaver",
+    "choices": [
+      {
+        "text": "Ask the Weaver to let the story end",
+        "target": "22_name_ending"
+      },
+      {
+        "text": "Offer the dream-thread to reweave the story",
+        "target": "21_festival_true"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "hollow",
+      "weaver",
+      "ending"
+    ]
+  },
+  "21_festival_true": {
+    "title": "The Festival, At Last",
+    "choices": [],
+    "ending": true,
+    "tags": [
+      "ending",
+      "festival",
+      "celebration"
+    ]
+  },
+  "02_village": {
+    "title": "Brindle Village",
+    "choices": [
+      {
+        "text": "Enter the Moth-Eater's Inn",
+        "target": "05_inn"
+      },
+      {
+        "text": "Visit the Archive of Lost Names",
+        "target": "06_archive"
+      },
+      {
+        "text": "Return to the Crossroads",
+        "target": "01_crossroads"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "village",
+      "safe"
+    ]
+  },
+  "03_thicket": {
+    "title": "The Whispering Thicket",
+    "choices": [
+      {
+        "text": "Trade a memory for safe passage",
+        "target": "07_glade"
+      },
+      {
+        "text": "Refuse and push through the brambles",
+        "target": "08_brambles"
+      },
+      {
+        "text": "Listen until the trees speak your name",
+        "target": "09_hollow"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "forest",
+      "danger"
+    ]
+  },
+  "19_cut_thread": {
+    "title": "The Cut Thread",
+    "choices": [],
+    "ending": true,
+    "tags": [
+      "ending",
+      "void"
+    ]
+  },
+  "13_festival": {
+    "title": "The Festival That Never Starts",
+    "choices": [
+      {
+        "text": "Play the hollow flute to start the music",
+        "target": "21_festival_true"
+      },
+      {
+        "text": "Cut the bunting and end the anticipation",
+        "target": "19_cut_thread"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "village",
+      "festival",
+      "puzzle"
+    ]
+  },
+  "07_glade": {
+    "title": "The Sunlit Glade",
+    "choices": [
+      {
+        "text": "Take the offered gift: a hollow flute",
+        "target": "16_flute"
+      },
+      {
+        "text": "Ask the glade where the stray festivals go",
+        "target": "13_festival"
+      }
+    ],
+    "ending": false,
+    "tags": [
+      "forest",
+      "glade"
+    ]
+  }
+}</script>
+<div class="node-list">
+<h2>All Passages</h2>
+<ul>
+<li><a href="01_crossroads.html">The Starlit Crossroads</a> <code>01_crossroads</code> — 3 choices</li>
+<li><a href="02_village.html">Brindle Village</a> <code>02_village</code> — 3 choices</li>
+<li><a href="03_thicket.html">The Whispering Thicket</a> <code>03_thicket</code> — 3 choices</li>
+<li><a href="04_observatory.html">The Obsidian Observatory</a> <code>04_observatory</code> — 3 choices</li>
+<li><a href="05_inn.html">The Moth-Eater's Inn</a> <code>05_inn</code> — 3 choices</li>
+<li><a href="06_archive.html">The Archive of Lost Names</a> <code>06_archive</code> — 3 choices</li>
+<li><a href="07_glade.html">The Sunlit Glade</a> <code>07_glade</code> — 2 choices</li>
+<li><a href="08_brambles.html">Bramble-Bound</a> <code>08_brambles</code> — 2 choices</li>
+<li><a href="09_hollow.html">The Hollow Hill</a> <code>09_hollow</code> — 2 choices</li>
+<li><a href="10_lens.html">Through the Lens</a> <code>10_lens</code> — 2 choices</li>
+<li><a href="11_quarters.html">The Astronomer's Quarters</a> <code>11_quarters</code> — 2 choices</li>
+<li><a href="12_backroom.html">The Back Room</a> <code>12_backroom</code> — 2 choices</li>
+<li><a href="13_festival.html">The Festival That Never Starts</a> <code>13_festival</code> — 2 choices</li>
+<li><a href="14_true_name.html">Your True Name</a> <code>14_true_name</code> — 2 choices</li>
+<li><a href="15_lock.html">The Picked Lock</a> <code>15_lock</code> — 2 choices</li>
+<li><a href="16_flute.html">The Hollow Flute</a> <code>16_flute</code> — 2 choices</li>
+<li><a href="17_weaver.html">The Weaver</a> <code>17_weaver</code> — 2 choices</li>
+<li><a href="18_lullaby.html">The Lullaby</a> <code>18_lullaby</code> — 2 choices</li>
+<li><a href="19_cut_thread.html">The Cut Thread</a> <code>19_cut_thread</code> <span class="badge ending-badge">ENDING</span> — 0 choices</li>
+<li><a href="20_log.html">The Last Log Entry</a> <code>20_log</code> — 2 choices</li>
+<li><a href="21_festival_true.html">The Festival, At Last</a> <code>21_festival_true</code> <span class="badge ending-badge">ENDING</span> — 0 choices</li>
+<li><a href="22_name_ending.html">Keeper</a> <code>22_name_ending</code> <span class="badge ending-badge">ENDING</span> — 0 choices</li>
+</ul></div>
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

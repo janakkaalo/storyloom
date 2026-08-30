@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Back Room — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="12_backroom">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<article class="passage">
+  <header class="passage-header">
+    <h1>The Back Room</h1>
+    <div class="meta"><span class="tag">inn</span> <span class="tag">dream</span></div>
+    <div class="inventory-add">You obtained: <span class='inv'>dream-thread</span></div>
+  </header>
+  <div class="prose"><div><h1>The Back Room</h1><p>The back room is larger than the inn. Its window looks out onto the <b>observatory</b>, though the inn is supposedly downhill in the village.</p><p>On the pillow: a single <b>dream-thread</b>, silver and warm.</p><p>When you sleep, you don’t dream of the past. You dream of the *draft* — the festival as it was first imagined, before it was cut from the story.</p><p>You wake with the thread in your fist. It wants to be woven.</p></div></div>
+  <nav class="choices">
+<h3>What do you do?</h3>
+<ul>
+  <li><a class="choice-link" href="13_festival.html">Sleep and dream the festival</a></li>
+  <li><a class="choice-link" href="04_observatory.html">Open the window that looks onto the observatory</a></li>
+</ul>
+</nav>
+
+</article>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

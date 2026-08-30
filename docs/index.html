@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StoryLoom — Interactive Fiction</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="index">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<div class="hero">
+  <h1>StoryLoom</h1>
+  <p>An interactive fiction woven from markdown. Choose your path — every choice matters.</p>
+  <div class="hero-actions">
+    <a class="btn primary" href="01_crossroads.html">▶ Begin Journey</a>
+    <a class="btn" href="map.html">🗺 View Map</a>
+  </div>
+</div>
+<div class="stats">
+  <div class="stat"><strong>22</strong> passages</div>
+  <div class="stat"><strong>44</strong> choices</div>
+  <div class="stat"><strong>3</strong> endings</div>
+</div>
+<h2>Start Here</h2>
+<ul>
+<li><a href="01_crossroads.html">The Starlit Crossroads</a> — You awaken where three roads meet under a fractured sky.</li>
+</ul>
+<div class="search-box">
+  <input id="search" placeholder="Search passages…" />
+  <ul id="search-results"></ul>
+</div>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

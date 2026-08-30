@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Through the Lens — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="10_lens">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<article class="passage">
+  <header class="passage-header">
+    <h1>Through the Lens</h1>
+    <div class="meta"><span class="tag">observatory</span> <span class="tag">vision</span></div>
+    
+  </header>
+  <div class="prose"><div><h1>Through the Lens</h1><p>You look.</p><p>You see <b>all paths at once</b> — the inn, the archive, the glade, the hollow — as threads on a loom. Each choice is a crossing. At the center, a single dark thread holds everything together.</p><p>If you cut it, the whole story unravels — and something else can be woven.</p><p>You also see yourself, from above, looking through the lens at yourself looking through the lens, forever.</p><p>Your hands are already on the shears.</p></div></div>
+  <nav class="choices">
+<h3>What do you do?</h3>
+<ul>
+  <li><a class="choice-link" href="19_cut_thread.html">Accept what you see and cut the central thread</a></li>
+  <li><a class="choice-link" href="04_observatory.html">Look away and keep the story intact</a></li>
+</ul>
+</nav>
+
+</article>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

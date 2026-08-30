@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Weaver — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="17_weaver">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<article class="passage">
+  <header class="passage-header">
+    <h1>The Weaver</h1>
+    <div class="meta"><span class="tag">hollow</span> <span class="tag">weaver</span> <span class="tag">ending</span></div>
+    
+  </header>
+  <div class="prose"><div><h1>The Weaver</h1><p>The Weaver is not a person. It’s the *shape* people make when they tend a story too long. Its hands are your hands. Its face is the astronomer's, and the innkeeper's, and yours.</p><p>“Weave or cut?” it asks, holding out two spools: one silver (ending), one shadow (continuation).</p><blockquote>“Every story wants to end. Every storyteller wants it to continue.”</blockquote><p>You realize the hollow *is* the loom’s bobbin — and you are the thread.</p></div></div>
+  <nav class="choices">
+<h3>What do you do?</h3>
+<ul>
+  <li><a class="choice-link" href="22_name_ending.html">Ask the Weaver to let the story end</a></li>
+  <li><a class="choice-link" href="21_festival_true.html">Offer the dream-thread to reweave the story</a></li>
+</ul>
+</nav>
+
+</article>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brindle Village — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="02_village">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<article class="passage">
+  <header class="passage-header">
+    <h1>Brindle Village</h1>
+    <div class="meta"><span class="tag">village</span> <span class="tag">safe</span></div>
+    <div class="inventory-add">You obtained: <span class='inv'>silver-coin</span></div>
+  </header>
+  <div class="prose"><div><h1>Brindle Village</h1><p>Brindle is wrong in a cozy way. Bunting flutters for a festival no one attends. Tables are set, stew is warm, but the villagers speak in half-sentences, as if listening for a cue.</p><p>An <b>old woman</b> presses a <b>silver coin</b> into your palm.</p><p>“This pays for one truth down at the archive. Don’t spend it on a lie.”</p><ul><li>The <b>Moth-Eater's Inn</b> glows with amber windows.</li><li>The <b>Archive of Lost Names</b> is a stone building with no doors — only a keyhole shaped like an eye.</li></ul><p>The coin is cold, heavier than it should be.</p></div></div>
+  <nav class="choices">
+<h3>What do you do?</h3>
+<ul>
+  <li><a class="choice-link" href="05_inn.html">Enter the Moth-Eater's Inn</a></li>
+  <li><a class="choice-link" href="06_archive.html" data-requires="silver-coin">Visit the Archive of Lost Names</a></li>
+  <li><a class="choice-link" href="01_crossroads.html">Return to the Crossroads</a></li>
+</ul>
+</nav>
+
+</article>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

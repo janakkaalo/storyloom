@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Sunlit Glade — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="07_glade">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<article class="passage">
+  <header class="passage-header">
+    <h1>The Sunlit Glade</h1>
+    <div class="meta"><span class="tag">forest</span> <span class="tag">glade</span></div>
+    <div class="inventory-add">You obtained: <span class='inv'>hollow-flute</span></div>
+  </header>
+  <div class="prose"><div><h1>The Sunlit Glade</h1><p>You whisper a childhood memory — the smell of rain on a tin roof — and the thicket *inhales*. Branches draw back.</p><p>Beyond is a <b>sunlit glade</b> that should not exist. Light falls like warm water. A <b>hollow flute</b> rests on a stone, carved from a single bone.</p><p>When you lift it, you *remember* the memory you gave, plus one you never lived: a festival in Brindle where everyone dances to flute music and no one remembers who started it.</p><p>The thicket kept its promise. It also kept your memory.</p></div></div>
+  <nav class="choices">
+<h3>What do you do?</h3>
+<ul>
+  <li><a class="choice-link" href="16_flute.html">Take the offered gift: a hollow flute</a></li>
+  <li><a class="choice-link" href="13_festival.html">Ask the glade where the stray festivals go</a></li>
+</ul>
+</nav>
+
+</article>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

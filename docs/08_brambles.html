@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bramble-Bound — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="08_brambles">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<article class="passage">
+  <header class="passage-header">
+    <h1>Bramble-Bound</h1>
+    <div class="meta"><span class="tag">forest</span> <span class="tag">danger</span></div>
+    
+  </header>
+  <div class="prose"><div><h1>Bramble-Bound</h1><p>You refuse. The thicket respects refusal — it simply makes you *earn* every step.</p><p>Thorns hook your sleeves, your hair. Each pull costs a thread of clothing, a scratch, a small forgotten thing: the name of a street, the taste of summer peaches.</p><p>You bleed, but you’re through. Ahead, a <b>hollow hill</b> pulses faintly. Behind, the crossroads is closer than it should be, as if distance rearranged itself while you weren’t looking.</p><p>You’ve learned: the thicket doesn’t lie. It just never mentions the price.</p></div></div>
+  <nav class="choices">
+<h3>What do you do?</h3>
+<ul>
+  <li><a class="choice-link" href="09_hollow.html" data-requires="hollow-flute">Crawl toward the hollow sound</a></li>
+  <li><a class="choice-link" href="01_crossroads.html">Stumble back to the crossroads, bleeding</a></li>
+</ul>
+</nav>
+
+</article>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

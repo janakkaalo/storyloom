@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Last Log Entry — StoryLoom</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-node="20_log">
+  <nav class="topnav">
+    <a class="brand" href="index.html">◈ StoryLoom</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
+      <a href="#" id="reset-progress">Reset</a>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <main class="main">
+      
+<article class="passage">
+  <header class="passage-header">
+    <h1>The Last Log Entry</h1>
+    <div class="meta"><span class="tag">observatory</span> <span class="tag">lore</span> <span class="tag">ending</span></div>
+    
+  </header>
+  <div class="prose"><div><h1>The Last Log Entry</h1><blockquote>“Day 2,441. The festival is a memory leak. Brindle rewinds to one breath before music because we never paid the cost of an ending. The hollow flute is the cost — one memory for one ending. I traded mine and forgot why I stayed. If you remember your name, you can pay it *forward* instead of back.”</blockquote><p>The log ends with a smeared handprint and a sketch of the <b>eye-shaped keyhole</b>.</p><p>You can sit at this desk and become what he was — keeper of the loom, watcher of threads — or you can burn this and let the loop finally run down on its own.</p></div></div>
+  <nav class="choices">
+<h3>What do you do?</h3>
+<ul>
+  <li><a class="choice-link" href="22_name_ending.html">Take the astronomer's place and keep the loom</a></li>
+  <li><a class="choice-link" href="01_crossroads.html">Burn the log and walk away</a></li>
+</ul>
+</nav>
+
+</article>
+
+    </main>
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      </div>
+      <div class="panel">
+        <h3>Progress</h3>
+        <p>Visited: <span id="visited-count">0</span> passages</p>
+        <button id="clear-history" class="btn small">Clear History</button>
+      </div>
+      <div class="panel">
+        <h3>How to Play</h3>
+        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
