@@ -28,8 +28,8 @@
     <div class="nav-links">
       <a href="index.html">Home</a>
       <a href="map.html">Map</a>
-      <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
-      <a href="#" id="reset-progress">Reset</a>
+      <button type="button" id="inventory-toggle" class="nav-btn">Inventory (<span id="inv-count">0</span>)</button>
+      <button type="button" id="reset-progress" class="nav-btn">Reset</button>
       <a class="gh" href="https://github.com/janakkaalo/storyloom" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </nav>
@@ -75,7 +75,7 @@
 
     </main>
     <aside class="sidebar">
-      <div class="panel glass">
+      <div id="inventory-panel" class="panel glass">
         <h3>◆ Inventory</h3>
         <ul id="inventory-list"><li><em>Empty — find items on your journey</em></li></ul>
       </div>

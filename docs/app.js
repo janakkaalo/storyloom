@@ -113,6 +113,21 @@
     const foot=document.getElementById("foot-node");
     if(foot && nodeId) foot.textContent=nodeId;
 
+    // Inventory: smooth scroll to panel, no hash change
+    document.getElementById("inventory-toggle")?.addEventListener("click",e=>{
+      e.preventDefault();
+      const panel=document.getElementById("inventory-panel") || document.getElementById("inventory-list")?.closest(".panel");
+      if(panel){
+        panel.scrollIntoView({behavior:"smooth", block:"center"});
+        panel.classList.add("highlight");
+        setTimeout(()=>panel.classList.remove("highlight"), 1600);
+      } else {
+        // fallback highlight list
+        const list=document.getElementById("inventory-list");
+        if(list){ list.style.transition="background .3s"; list.style.background="rgba(255,137,6,0.12)"; setTimeout(()=>list.style.background="", 1200); }
+      }
+    });
+
     document.getElementById("reset-progress")?.addEventListener("click",e=>{
       e.preventDefault();
       localStorage.removeItem(INV_KEY);localStorage.removeItem(VISITED_KEY);
@@ -165,15 +180,7 @@
       }catch(e){mapContainer.textContent="Map failed: "+e}
     }
 
-    // Add subtle hover tilt to glass cards
-    document.querySelectorAll(".glass").forEach(card=>{
-      card.addEventListener("mousemove", (e)=>{
-        const r=card.getBoundingClientRect();
-        const x=(e.clientX - r.left)/r.width - .5;
-        const y=(e.clientY - r.top)/r.height - .5;
-        card.style.transform=`perspective(800px) rotateX(${(-y*4).toFixed(2)}deg) rotateY(${(x*4).toFixed(2)}deg) translateZ(0)`;
-      });
-      card.addEventListener("mouseleave", ()=>{card.style.transform=""});
-    });
+    // Removed aggressive tilt — caused edge shake on touch/pen devices.
+    // Keep only CSS hover lift (translateY) for choices; respects prefers-reduced-motion
   });
 })();
