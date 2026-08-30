@@ -16,31 +16,67 @@ def _load_template(template_path: str) -> str:
         return f.read()
 
 
+# Curated open-source Unsplash images (free to use, no attribution required but credited)
+# Each URL uses w=1200&auto=format&fit=crop&q=80 for performance
+FALLBACK_IMAGES = {
+    "crossroads": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&auto=format&fit=crop&q=80",
+    "village": "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1200&auto=format&fit=crop&q=80",
+    "forest": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200&auto=format&fit=crop&q=80",
+    "thicket": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200&auto=format&fit=crop&q=80",
+    "observatory": "https://images.unsplash.com/photo-1531306728370-e2ebd9d7bb99?w=1200&auto=format&fit=crop&q=80",
+    "inn": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&auto=format&fit=crop&q=80",
+    "archive": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1200&auto=format&fit=crop&q=80",
+    "glade": "https://images.unsplash.com/photo-1425913397330-cf8af2ff40a1?w=1200&auto=format&fit=crop&q=80",
+    "hollow": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1200&auto=format&fit=crop&q=80",
+    "festival": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=1200&auto=format&fit=crop&q=80",
+    "ending": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop&q=80",
+    "default": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop&q=80",
+}
+
+def _image_for_node(node: StoryNode) -> str:
+    if node.image:
+        return node.image
+    # try id substring
+    nid = node.id.lower()
+    for key, url in FALLBACK_IMAGES.items():
+        if key in nid:
+            return url
+    # try tags
+    for tag in node.tags:
+        if tag.lower() in FALLBACK_IMAGES:
+            return FALLBACK_IMAGES[tag.lower()]
+    if node.ending:
+        return FALLBACK_IMAGES["ending"]
+    return FALLBACK_IMAGES["default"]
+
+
 def _render_node(node: StoryNode, nodes: dict[str, StoryNode], template: str, basepath: str) -> str:
     # markdown body to html
     html_body = markdown_to_html_node(node.body_markdown).to_html() if node.body_markdown else "<p><em>No content</em></p>"
 
+    hero_img = _image_for_node(node)
+
     # choices html
     choices_html = ""
     if node.choices:
-        choices_html += '<nav class="choices">\n<h3>What do you do?</h3>\n<ul>\n'
+        choices_html += '<nav class="choices">\n<h3>✦ Choose your thread</h3>\n<ul>\n'
         for ch in node.choices:
             target_html = ch.target + ".html"
-            # check if requires inventory
             target_node = nodes.get(ch.target)
             reqs = target_node.inventory_requires if target_node else []
             req_attr = f' data-requires="{",".join(reqs)}"' if reqs else ""
-            choices_html += f'  <li><a class="choice-link" href="{target_html}"{req_attr}>{ch.text}</a></li>\n'
+            # arrow icon
+            choices_html += f'  <li><a class="choice-link" href="{target_html}"{req_attr}><span class="choice-arrow">→</span> {ch.text}</a></li>\n'
         choices_html += "</ul>\n</nav>\n"
     elif node.ending:
-        choices_html = '<div class="ending"><p>★ <strong>Ending reached</strong> — <a href="index.html">Restart</a> · <a href="map.html">View Map</a></p></div>'
+        choices_html = '<div class="ending glass"><p>★ <strong>Ending reached</strong> — <a href="index.html">Restart</a> · <a href="map.html">View Map</a></p></div>'
     else:
-        choices_html = '<div class="deadend"><p><em>Dead end.</em> <a href="index.html">Restart</a></p></div>'
+        choices_html = '<div class="deadend glass"><p><em>Dead end.</em> <a href="index.html">Restart</a></p></div>'
 
     # inventory badge
     inv_html = ""
     if node.inventory_add:
-        inv_html = '<div class="inventory-add">You obtained: ' + ", ".join(f"<span class='inv'>{x}</span>" for x in node.inventory_add) + "</div>"
+        inv_html = '<div class="inventory-add">✦ You obtained: ' + ", ".join(f"<span class='inv'>{x}</span>" for x in node.inventory_add) + "</div>"
     if node.inventory_requires:
         inv_html += '<div class="inventory-req">Requires: ' + ", ".join(f"<span class='inv req'>{x}</span>" for x in node.inventory_requires) + "</div>"
 
@@ -49,14 +85,23 @@ def _render_node(node: StoryNode, nodes: dict[str, StoryNode], template: str, ba
         tags_html = " ".join(f'<span class="tag">{t}</span>' for t in node.tags)
 
     content = f"""
-<article class="passage">
-  <header class="passage-header">
-    <h1>{node.title}</h1>
-    <div class="meta">{tags_html}</div>
-    {inv_html}
-  </header>
-  <div class="prose">{html_body}</div>
-  {choices_html}
+<article class="passage reveal">
+  <div class="passage-hero">
+    <img src="{hero_img}" alt="{node.title}" loading="lazy" />
+    <div class="hero-overlay"></div>
+    <div class="hero-caption">
+      <div class="hero-tags">{tags_html}</div>
+      <h1 class="hero-title">{node.title}</h1>
+      <p class="hero-desc">{node.description}</p>
+    </div>
+  </div>
+  <div class="passage-body">
+    <header class="passage-header">
+      {inv_html}
+    </header>
+    <div class="prose">{html_body}</div>
+    {choices_html}
+  </div>
 </article>
 """
     # replace placeholders
@@ -71,29 +116,34 @@ def _render_node(node: StoryNode, nodes: dict[str, StoryNode], template: str, ba
 
 
 def _generate_map_page(nodes: dict[str, StoryNode], template: str, basepath: str) -> str:
-    # Build SVG + list
-    # Simple layout: radial or list; we generate a SVG with nodes as boxes
-    # For simplicity, use a vertical list + SVG edges
-    # Compute nodes JSON for JS graph
     graph = {
         nid: {"title": n.title, "choices": [{"text": c.text, "target": c.target} for c in n.choices], "ending": n.ending, "tags": n.tags}
         for nid, n in nodes.items()
     }
     graph_json = json.dumps(graph, indent=2)
 
-    # Build map content with interactive SVG via JS
     content = f"""
-<h1>Story Map</h1>
-<p class="subtitle">{len(nodes)} passages · {sum(len(n.choices) for n in nodes.values())} choices</p>
-<div id="map-container"></div>
+<div class="page-hero reveal">
+  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1451187580459-43490279c429?w=1600&auto=format&fit=crop&q=80')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <h1>Cartography of Threads</h1>
+    <p class="subtitle">{len(nodes)} passages · {sum(len(n.choices) for n in nodes.values())} choices · {sum(1 for n in nodes.values() if n.ending)} endings</p>
+  </div>
+</div>
+<div class="glass map-intro reveal">
+  <p>Every passage is a knot. Every choice, a thread. Explore the weave — endings glow amber.</p>
+</div>
+<div id="map-container" class="reveal"></div>
 <script type="application/json" id="graph-data">{graph_json}</script>
-<div class="node-list">
+<div class="node-list reveal">
 <h2>All Passages</h2>
 <ul>
 """
     for nid, node in sorted(nodes.items()):
         ending_badge = ' <span class="badge ending-badge">ENDING</span>' if node.ending else ""
-        content += f'<li><a href="{nid}.html">{node.title}</a> <code>{nid}</code>{ending_badge} — {len(node.choices)} choices</li>\n'
+        thumb = _image_for_node(node)
+        content += f'<li class="map-list-item"><img class="map-thumb" src="{thumb}" alt="" loading="lazy" /><div><a href="{nid}.html">{node.title}</a> <code>{nid}</code>{ending_badge} — {len(node.choices)} choices<br><small>{node.description}</small></div></li>\n'
     content += "</ul></div>"
 
     out = template.replace("{{ Title }}", "Map — StoryLoom")
@@ -118,33 +168,47 @@ def _generate_index_page(nodes: dict[str, StoryNode], template: str, basepath: s
         if not starts:
             starts = list(nodes.values())[:1]
     content = """
-<div class="hero">
-  <h1>StoryLoom</h1>
-  <p>An interactive fiction woven from markdown. Choose your path — every choice matters.</p>
-  <div class="hero-actions">
-    <a class="btn primary" href="{start}.html">▶ Begin Journey</a>
-    <a class="btn" href="map.html">🗺 View Map</a>
+<div class="hero-landing reveal">
+  <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1600&auto=format&fit=crop&q=80')"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="eyebrow">INTERACTIVE FICTION · OPEN SOURCE</div>
+    <h1 class="gradient-text">StoryLoom</h1>
+    <p class="hero-subtitle">Weave markdown into worlds. Three roads, one loom, infinite threads — choose your path where every choice remembers you.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="{start}.html">▶ Begin Journey</a>
+      <a class="btn glass" href="map.html">🗺 View Map</a>
+    </div>
+    <div class="hero-meta">Built with glass, starlight, and <a href="https://github.com/blackjoker/storyloom">open-source</a> · Images by Unsplash</div>
   </div>
 </div>
-<div class="stats">
-  <div class="stat"><strong>{nodes}</strong> passages</div>
-  <div class="stat"><strong>{choices}</strong> choices</div>
-  <div class="stat"><strong>{endings}</strong> endings</div>
+<div class="stats glass reveal">
+  <div class="stat"><strong>{nodes}</strong><span>passages</span></div>
+  <div class="stat"><strong>{choices}</strong><span>choices</span></div>
+  <div class="stat"><strong>{endings}</strong><span>endings</span></div>
 </div>
+<div class="start-section reveal">
 <h2>Start Here</h2>
-<ul>
+<ul class="start-list">
 {starts_list}
 </ul>
-<div class="search-box">
-  <input id="search" placeholder="Search passages…" />
+</div>
+<div class="search-box glass reveal">
+  <h3>Search the Loom</h3>
+  <input id="search" placeholder="Search passages, tags, lore…" />
   <ul id="search-results"></ul>
+</div>
+<div class="feature-grid reveal">
+  <div class="feature glass"><h4>📜 Markdown → Myth</h4><p>Write frontmatter + prose. StoryLoom weaves it into a playable site — no server.</p></div>
+  <div class="feature glass"><h4>🧭 Inventory & Memory</h4><p>Items gate choices. Visits persist in localStorage. Progress is yours alone.</p></div>
+  <div class="feature glass"><h4>🗺 Living Map</h4><p>Auto-generated cartography shows every thread and ending at a glance.</p></div>
 </div>
 """.format(
         start=starts[0].id if starts else "index",
         nodes=len(nodes),
         choices=sum(len(n.choices) for n in nodes.values()),
         endings=sum(1 for n in nodes.values() if n.ending),
-        starts_list="\n".join(f'<li><a href="{s.id}.html">{s.title}</a> — {s.description or "No description"}</li>' for s in starts),
+        starts_list="\n".join(f'<li class="start-card glass"><img src="{_image_for_node(s)}" alt="" loading="lazy"/><div><a href="{s.id}.html">{s.title}</a><p>{s.description or "No description"}</p></div></li>' for s in starts),
     )
 
     out = template.replace("{{ Title }}", "StoryLoom — Interactive Fiction")

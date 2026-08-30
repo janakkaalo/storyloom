@@ -45,6 +45,7 @@ class StoryNode:
     inventory_add: list[str] = field(default_factory=list)
     inventory_requires: list[str] = field(default_factory=list)
     ending: bool = False
+    image: str = ""  # open-source hero image URL (Unsplash)
 
 
 FRONTMATTER_RE = re.compile(r"^---\s*\n(.*?)\n---\s*\n(.*)", re.DOTALL)
@@ -179,6 +180,7 @@ def load_story_nodes(content_dir: str) -> dict[str, StoryNode]:
                 inventory_add=data.get("inventory_add", []) if isinstance(data.get("inventory_add"), list) else [],
                 inventory_requires=data.get("inventory_requires", []) if isinstance(data.get("inventory_requires"), list) else [],
                 ending=bool(data.get("ending", False)),
+                image=data.get("image", "") if isinstance(data.get("image"), str) else "",
             )
             nodes[node_id] = node
     return nodes

@@ -1,6 +1,7 @@
 ---
 title: The Starlit Crossroads
 description: You awaken where three roads meet under a fractured sky.
+image: https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop&q=80
 choices:
   - text: Follow the lanterns to Brindle Village
     target: 02_village.md

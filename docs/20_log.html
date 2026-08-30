@@ -3,60 +3,93 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="StoryLoom — weave markdown into playable hypertext fiction. Glass, starlight, and open-source." />
+  <meta name="theme-color" content="#0f0e17" />
   <title>The Last Log Entry — StoryLoom</title>
+  <!-- Open-source fonts: Inter + Cormorant Garamond + JetBrains Mono (all OFL) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body data-node="20_log">
-  <nav class="topnav">
+  <!-- Animated glass background -->
+  <div class="bg">
+    <div class="bg-orbs">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+    <div class="bg-grain"></div>
+  </div>
+
+  <nav class="topnav glass">
     <a class="brand" href="index.html">◈ StoryLoom</a>
     <div class="nav-links">
       <a href="index.html">Home</a>
       <a href="map.html">Map</a>
       <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
       <a href="#" id="reset-progress">Reset</a>
+      <a class="gh" href="https://github.com/blackjoker/storyloom" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </nav>
 
   <div class="layout">
-    <main class="main">
+    <main class="main glass">
       
-<article class="passage">
-  <header class="passage-header">
-    <h1>The Last Log Entry</h1>
-    <div class="meta"><span class="tag">observatory</span> <span class="tag">lore</span> <span class="tag">ending</span></div>
-    
-  </header>
-  <div class="prose"><div><h1>The Last Log Entry</h1><blockquote>“Day 2,441. The festival is a memory leak. Brindle rewinds to one breath before music because we never paid the cost of an ending. The hollow flute is the cost — one memory for one ending. I traded mine and forgot why I stayed. If you remember your name, you can pay it *forward* instead of back.”</blockquote><p>The log ends with a smeared handprint and a sketch of the <b>eye-shaped keyhole</b>.</p><p>You can sit at this desk and become what he was — keeper of the loom, watcher of threads — or you can burn this and let the loop finally run down on its own.</p></div></div>
-  <nav class="choices">
-<h3>What do you do?</h3>
+<article class="passage reveal">
+  <div class="passage-hero">
+    <img src="https://images.unsplash.com/photo-1531306728370-e2ebd9d7bb99?w=1200&auto=format&fit=crop&q=80" alt="The Last Log Entry" loading="lazy" />
+    <div class="hero-overlay"></div>
+    <div class="hero-caption">
+      <div class="hero-tags"><span class="tag">observatory</span> <span class="tag">lore</span> <span class="tag">ending</span></div>
+      <h1 class="hero-title">The Last Log Entry</h1>
+      <p class="hero-desc">The truth the astronomer left for the next keeper.</p>
+    </div>
+  </div>
+  <div class="passage-body">
+    <header class="passage-header">
+      
+    </header>
+    <div class="prose"><div><h1>The Last Log Entry</h1><blockquote>“Day 2,441. The festival is a memory leak. Brindle rewinds to one breath before music because we never paid the cost of an ending. The hollow flute is the cost — one memory for one ending. I traded mine and forgot why I stayed. If you remember your name, you can pay it *forward* instead of back.”</blockquote><p>The log ends with a smeared handprint and a sketch of the <b>eye-shaped keyhole</b>.</p><p>You can sit at this desk and become what he was — keeper of the loom, watcher of threads — or you can burn this and let the loop finally run down on its own.</p></div></div>
+    <nav class="choices">
+<h3>✦ Choose your thread</h3>
 <ul>
-  <li><a class="choice-link" href="22_name_ending.html">Take the astronomer's place and keep the loom</a></li>
-  <li><a class="choice-link" href="01_crossroads.html">Burn the log and walk away</a></li>
+  <li><a class="choice-link" href="22_name_ending.html"><span class="choice-arrow">→</span> Take the astronomer's place and keep the loom</a></li>
+  <li><a class="choice-link" href="01_crossroads.html"><span class="choice-arrow">→</span> Burn the log and walk away</a></li>
 </ul>
 </nav>
 
+  </div>
 </article>
 
     </main>
     <aside class="sidebar">
-      <div class="panel">
-        <h3>Inventory</h3>
-        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      <div class="panel glass">
+        <h3>◆ Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty — find items on your journey</em></li></ul>
       </div>
-      <div class="panel">
-        <h3>Progress</h3>
-        <p>Visited: <span id="visited-count">0</span> passages</p>
-        <button id="clear-history" class="btn small">Clear History</button>
+      <div class="panel glass">
+        <h3>◍ Progress</h3>
+        <p>Visited <strong><span id="visited-count">0</span></strong> passages</p>
+        <div class="progress-bar"><div id="progress-fill"></div></div>
+        <button id="clear-history" class="btn small glass">Clear History</button>
       </div>
-      <div class="panel">
+      <div class="panel glass howto">
         <h3>How to Play</h3>
-        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+        <p>Choose paths, collect items, unlock hidden routes. Progress saves locally. Images from <a href="https://unsplash.com" target="_blank">Unsplash</a> (open-source).</p>
+        <p class="tiny">Fonts: Inter, Cormorant Garamond, JetBrains Mono — all OFL.</p>
+      </div>
+      <div class="panel glass">
+        <h3>Credits</h3>
+        <p class="tiny">Glass design · Animated orbs · Built by <a href="https://github.com/blackjoker">blackjoker</a></p>
       </div>
     </aside>
   </div>
 
   <footer class="footer">
-    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+    <p>Built with <a href="https://github.com/blackjoker/storyloom">StoryLoom</a> by <a href="https://github.com/blackjoker">blackjoker</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+    <p class="tiny">Photos: <a href="https://unsplash.com/license">Unsplash License</a> · Fonts: Google Fonts OFL</p>
   </footer>
 
   <script src="app.js"></script>

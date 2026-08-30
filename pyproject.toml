@@ -13,7 +13,8 @@ keywords = ["interactive-fiction", "static-site", "markdown", "choose-your-own-a
 storyloom = "storyloom.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/your-username/storyloom"
+Homepage = "https://github.com/blackjoker/storyloom"
+Repository = "https://github.com/blackjoker/storyloom"
 
 [build-system]
 requires = ["setuptools>=61"]

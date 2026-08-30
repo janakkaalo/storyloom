@@ -3,26 +3,52 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="StoryLoom — weave markdown into playable hypertext fiction. Glass, starlight, and open-source." />
+  <meta name="theme-color" content="#0f0e17" />
   <title>Map — StoryLoom</title>
+  <!-- Open-source fonts: Inter + Cormorant Garamond + JetBrains Mono (all OFL) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body data-node="map">
-  <nav class="topnav">
+  <!-- Animated glass background -->
+  <div class="bg">
+    <div class="bg-orbs">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+    <div class="bg-grain"></div>
+  </div>
+
+  <nav class="topnav glass">
     <a class="brand" href="index.html">◈ StoryLoom</a>
     <div class="nav-links">
       <a href="index.html">Home</a>
       <a href="map.html">Map</a>
       <a href="#" id="inventory-toggle">Inventory (<span id="inv-count">0</span>)</a>
       <a href="#" id="reset-progress">Reset</a>
+      <a class="gh" href="https://github.com/blackjoker/storyloom" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </nav>
 
   <div class="layout">
-    <main class="main">
+    <main class="main glass">
       
-<h1>Story Map</h1>
-<p class="subtitle">22 passages · 44 choices</p>
-<div id="map-container"></div>
+<div class="page-hero reveal">
+  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1451187580459-43490279c429?w=1600&auto=format&fit=crop&q=80')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <h1>Cartography of Threads</h1>
+    <p class="subtitle">22 passages · 44 choices · 3 endings</p>
+  </div>
+</div>
+<div class="glass map-intro reveal">
+  <p>Every passage is a knot. Every choice, a thread. Explore the weave — endings glow amber.</p>
+</div>
+<div id="map-container" class="reveal"></div>
 <script type="application/json" id="graph-data">{
   "12_backroom": {
     "title": "The Back Room",
@@ -427,52 +453,59 @@
     ]
   }
 }</script>
-<div class="node-list">
+<div class="node-list reveal">
 <h2>All Passages</h2>
 <ul>
-<li><a href="01_crossroads.html">The Starlit Crossroads</a> <code>01_crossroads</code> — 3 choices</li>
-<li><a href="02_village.html">Brindle Village</a> <code>02_village</code> — 3 choices</li>
-<li><a href="03_thicket.html">The Whispering Thicket</a> <code>03_thicket</code> — 3 choices</li>
-<li><a href="04_observatory.html">The Obsidian Observatory</a> <code>04_observatory</code> — 3 choices</li>
-<li><a href="05_inn.html">The Moth-Eater's Inn</a> <code>05_inn</code> — 3 choices</li>
-<li><a href="06_archive.html">The Archive of Lost Names</a> <code>06_archive</code> — 3 choices</li>
-<li><a href="07_glade.html">The Sunlit Glade</a> <code>07_glade</code> — 2 choices</li>
-<li><a href="08_brambles.html">Bramble-Bound</a> <code>08_brambles</code> — 2 choices</li>
-<li><a href="09_hollow.html">The Hollow Hill</a> <code>09_hollow</code> — 2 choices</li>
-<li><a href="10_lens.html">Through the Lens</a> <code>10_lens</code> — 2 choices</li>
-<li><a href="11_quarters.html">The Astronomer's Quarters</a> <code>11_quarters</code> — 2 choices</li>
-<li><a href="12_backroom.html">The Back Room</a> <code>12_backroom</code> — 2 choices</li>
-<li><a href="13_festival.html">The Festival That Never Starts</a> <code>13_festival</code> — 2 choices</li>
-<li><a href="14_true_name.html">Your True Name</a> <code>14_true_name</code> — 2 choices</li>
-<li><a href="15_lock.html">The Picked Lock</a> <code>15_lock</code> — 2 choices</li>
-<li><a href="16_flute.html">The Hollow Flute</a> <code>16_flute</code> — 2 choices</li>
-<li><a href="17_weaver.html">The Weaver</a> <code>17_weaver</code> — 2 choices</li>
-<li><a href="18_lullaby.html">The Lullaby</a> <code>18_lullaby</code> — 2 choices</li>
-<li><a href="19_cut_thread.html">The Cut Thread</a> <code>19_cut_thread</code> <span class="badge ending-badge">ENDING</span> — 0 choices</li>
-<li><a href="20_log.html">The Last Log Entry</a> <code>20_log</code> — 2 choices</li>
-<li><a href="21_festival_true.html">The Festival, At Last</a> <code>21_festival_true</code> <span class="badge ending-badge">ENDING</span> — 0 choices</li>
-<li><a href="22_name_ending.html">Keeper</a> <code>22_name_ending</code> <span class="badge ending-badge">ENDING</span> — 0 choices</li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="01_crossroads.html">The Starlit Crossroads</a> <code>01_crossroads</code> — 3 choices<br><small>You awaken where three roads meet under a fractured sky.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="02_village.html">Brindle Village</a> <code>02_village</code> — 3 choices<br><small>A village that remembers festivals that never happened.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="03_thicket.html">The Whispering Thicket</a> <code>03_thicket</code> — 3 choices<br><small>A forest that negotiates.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1531306728370-e2ebd9d7bb99?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="04_observatory.html">The Obsidian Observatory</a> <code>04_observatory</code> — 3 choices<br><small>A lens that shows the story as the stars see it.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="05_inn.html">The Moth-Eater's Inn</a> <code>05_inn</code> — 3 choices<br><small>A warm hearth that charges in stories, not coin.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="06_archive.html">The Archive of Lost Names</a> <code>06_archive</code> — 3 choices<br><small>A library where every book is blank until you pay.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1425913397330-cf8af2ff40a1?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="07_glade.html">The Sunlit Glade</a> <code>07_glade</code> — 2 choices<br><small>A kindness you didn't earn.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="08_brambles.html">Bramble-Bound</a> <code>08_brambles</code> — 2 choices<br><small>A choice that costs skin.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="09_hollow.html">The Hollow Hill</a> <code>09_hollow</code> — 2 choices<br><small>Where the story listens back.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1531306728370-e2ebd9d7bb99?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="10_lens.html">Through the Lens</a> <code>10_lens</code> — 2 choices<br><small>Seeing the weave.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1531306728370-e2ebd9d7bb99?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="11_quarters.html">The Astronomer's Quarters</a> <code>11_quarters</code> — 2 choices<br><small>Someone lived here until recently. The tea is still warm.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="12_backroom.html">The Back Room</a> <code>12_backroom</code> — 2 choices<br><small>A room that shouldn't fit inside the inn.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="13_festival.html">The Festival That Never Starts</a> <code>13_festival</code> — 2 choices<br><small>A celebration stuck one note before the chorus.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="14_true_name.html">Your True Name</a> <code>14_true_name</code> — 2 choices<br><small>A name is a key.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="15_lock.html">The Picked Lock</a> <code>15_lock</code> — 2 choices<br><small>The door sees you.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="16_flute.html">The Hollow Flute</a> <code>16_flute</code> — 2 choices<br><small>An instrument that plays one note the world has been waiting for.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="17_weaver.html">The Weaver</a> <code>17_weaver</code> — 2 choices<br><small>You meet the one who built the loom.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="18_lullaby.html">The Lullaby</a> <code>18_lullaby</code> — 2 choices<br><small>A song that puts the forest to sleep and wakes the hill.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="19_cut_thread.html">The Cut Thread</a> <code>19_cut_thread</code> <span class="badge ending-badge">ENDING</span> — 0 choices<br><small>An ending that is also an unweaving.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1531306728370-e2ebd9d7bb99?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="20_log.html">The Last Log Entry</a> <code>20_log</code> — 2 choices<br><small>The truth the astronomer left for the next keeper.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="21_festival_true.html">The Festival, At Last</a> <code>21_festival_true</code> <span class="badge ending-badge">ENDING</span> — 0 choices<br><small>A true ending.</small></div></li>
+<li class="map-list-item"><img class="map-thumb" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop&q=80" alt="" loading="lazy" /><div><a href="22_name_ending.html">Keeper</a> <code>22_name_ending</code> <span class="badge ending-badge">ENDING</span> — 0 choices<br><small>A name becomes a role.</small></div></li>
 </ul></div>
     </main>
     <aside class="sidebar">
-      <div class="panel">
-        <h3>Inventory</h3>
-        <ul id="inventory-list"><li><em>Empty</em></li></ul>
+      <div class="panel glass">
+        <h3>◆ Inventory</h3>
+        <ul id="inventory-list"><li><em>Empty — find items on your journey</em></li></ul>
       </div>
-      <div class="panel">
-        <h3>Progress</h3>
-        <p>Visited: <span id="visited-count">0</span> passages</p>
-        <button id="clear-history" class="btn small">Clear History</button>
+      <div class="panel glass">
+        <h3>◍ Progress</h3>
+        <p>Visited <strong><span id="visited-count">0</span></strong> passages</p>
+        <div class="progress-bar"><div id="progress-fill"></div></div>
+        <button id="clear-history" class="btn small glass">Clear History</button>
       </div>
-      <div class="panel">
+      <div class="panel glass howto">
         <h3>How to Play</h3>
-        <p>Choose paths, collect items, unlock hidden routes. Your progress is saved locally.</p>
+        <p>Choose paths, collect items, unlock hidden routes. Progress saves locally. Images from <a href="https://unsplash.com" target="_blank">Unsplash</a> (open-source).</p>
+        <p class="tiny">Fonts: Inter, Cormorant Garamond, JetBrains Mono — all OFL.</p>
+      </div>
+      <div class="panel glass">
+        <h3>Credits</h3>
+        <p class="tiny">Glass design · Animated orbs · Built by <a href="https://github.com/blackjoker">blackjoker</a></p>
       </div>
     </aside>
   </div>
 
   <footer class="footer">
-    <p>Built with <a href="https://github.com/your-username/storyloom">StoryLoom</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+    <p>Built with <a href="https://github.com/blackjoker/storyloom">StoryLoom</a> by <a href="https://github.com/blackjoker">blackjoker</a> — weave markdown into worlds · <span id="foot-node"></span></p>
+    <p class="tiny">Photos: <a href="https://unsplash.com/license">Unsplash License</a> · Fonts: Google Fonts OFL</p>
   </footer>
 
   <script src="app.js"></script>
