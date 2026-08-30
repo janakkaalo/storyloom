@@ -8,7 +8,7 @@
 
 ![StoryLoom hero](https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop&q=80)
 
-**Live demo after deploy:** `https://blackjoker.github.io/storyloom/` · **Repo:** `https://github.com/blackjoker/storyloom`
+**Live demo after deploy:** `https://janakkaalo.github.io/storyloom/` · **Repo:** `https://github.com/janakkaalo/storyloom`
 
 ---
 
@@ -34,7 +34,7 @@
 - **Game-like state without backend** — `localStorage` inventory auto-collect, locked choices, visited progress bar, reset
 - **Validation** — missing targets, orphans, dead-ends, unobtainable items
 - **Map & Search** — auto-generated `map.html` (glass grid + thumbnails) + `search.json` client search
-- **Deploy-ready** — outputs `docs/` with `.nojekyll`, basepath-aware links, **GitHub Actions** Pages workflow (`blackjoker/storyloom`)
+- **Deploy-ready** — outputs `docs/` with `.nojekyll`, basepath-aware links, **GitHub Actions** Pages workflow (`janakkaalo/storyloom`)
 
 Example bundle: **22 passages, 3 endings** — Starlit Crossroads · Brindle Village · Whispering Thicket · Obsidian Observatory
 
@@ -63,7 +63,7 @@ Example bundle: **22 passages, 3 endings** — Starlit Crossroads · Brindle Vil
 ### 1) Clone
 
 ```bash
-git clone https://github.com/blackjoker/storyloom.git
+git clone https://github.com/janakkaalo/storyloom.git
 cd storyloom
 ```
 
@@ -87,10 +87,10 @@ python -m storyloom.cli validate
 ### 4) Build the static site
 
 ```bash
-# for local or user page (blackjoker.github.io)
+# for local or user page (janakkaalo.github.io)
 python -m storyloom.cli build --basepath "/"
 
-# for project page (blackjoker.github.io/storyloom) — auto in Actions
+# for project page (janakkaalo.github.io/storyloom) — auto in Actions
 python -m storyloom.cli build --basepath "/storyloom/"
 # or via helper:
 ./build.sh "/storyloom/"
@@ -163,7 +163,7 @@ python -m storyloom.cli build --content stories/my_tale --output docs --basepath
 ## 🗂 Project layout
 
 ```
-storyloom/  (repo: blackjoker/storyloom)
+storyloom/  (repo: janakkaalo/storyloom)
   storyloom/
     cli.py | parser.py | validator.py | generator.py
     blocks.py / htmlnode.py / textnode.py   # markdown → HTML (stdlib only)
@@ -172,24 +172,24 @@ storyloom/  (repo: blackjoker/storyloom)
     static/app.js        # inventory, progress bar, IntersectionObserver reveal, parallax, tilt, search, map
   stories/example/  # 22 sample passages (add `image:` to override hero)
   docs/             # generated site (commit for Pages) + .nojekyll
-  .github/workflows/gh-pages.yml  # builds with correct basepath for blackjoker/storyloom
+  .github/workflows/gh-pages.yml  # builds with correct basepath for janakkaalo/storyloom
   build.sh | pyproject.toml
 ```
 
 ---
 
-## 🌐 Deploy to GitHub Pages (as blackjoker)
+## 🌐 Deploy to GitHub Pages (as janakkaalo)
 
 **Option A — GitHub Actions (recommended, already wired):**
 
-1. Create repo `blackjoker/storyloom` on GitHub (empty).
+1. Create repo `janakkaalo/storyloom` on GitHub (empty).
 2. Push:
    ```bash
-   git remote add origin https://github.com/blackjoker/storyloom.git
+   git remote add origin https://github.com/janakkaalo/storyloom.git
    git push -u origin main
    ```
 3. In **Settings → Pages** → **Build and deployment** → **Source: GitHub Actions**.
-4. Push to `main` triggers `.github/workflows/gh-pages.yml` → builds with `BASE=/storyloom/` and deploys `docs/` → `https://blackjoker.github.io/storyloom/`.
+4. Push to `main` triggers `.github/workflows/gh-pages.yml` → builds with `BASE=/storyloom/` and deploys `docs/` → `https://janakkaalo.github.io/storyloom/`.
 
 **Option B — Manual `docs/` branch:**
 
@@ -199,7 +199,7 @@ git add docs && git commit -m "publish" && git push
 # Settings → Pages → Source: Deploy from branch → Branch: main, Folder: /docs
 ```
 
-For a user site (`blackjoker.github.io`), use `https://github.com/blackjoker/blackjoker.github.io` and `BASE=/`.
+For a user site (`janakkaalo.github.io`), use `https://github.com/janakkaalo/janakkaalo.github.io` and `BASE=/`.
 
 ---
 

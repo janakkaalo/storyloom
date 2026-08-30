@@ -179,7 +179,7 @@ def _generate_index_page(nodes: dict[str, StoryNode], template: str, basepath: s
       <a class="btn primary" href="{start}.html">▶ Begin Journey</a>
       <a class="btn glass" href="map.html">🗺 View Map</a>
     </div>
-    <div class="hero-meta">Built with glass, starlight, and <a href="https://github.com/blackjoker/storyloom">open-source</a> · Images by Unsplash</div>
+    <div class="hero-meta">Built with glass, starlight, and <a href="https://github.com/janakkaalo/storyloom">open-source</a> · Images by Unsplash</div>
   </div>
 </div>
 <div class="stats glass reveal">
